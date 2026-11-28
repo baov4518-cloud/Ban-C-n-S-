@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Nề Nếp Lớp Học",
+  "description": "Ứng dụng quản lý nề nếp, theo dõi vi phạm học sinh theo thời gian thực, tổng hợp tuần, danh sách nhắc nhở và phòng chat lớp học.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
